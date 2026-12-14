@@ -30,22 +30,6 @@
 
 ---
 
-## Certifications
-
-<p align="center">
-  <img src="https://img.shields.io/badge/SC--300-Microsoft_Identity_%26_Access_Administrator-0078D4?style=flat-square&logo=microsoft&logoColor=white" />
-  &nbsp;
-  <img src="https://img.shields.io/badge/AZ--500-Microsoft_Azure_Security_Engineer-0078D4?style=flat-square&logo=microsoftazure&logoColor=white" />
-  &nbsp;
-  <img src="https://img.shields.io/badge/Security%2B-CompTIA-E02020?style=flat-square&logoColor=white" />
-  &nbsp;
-  <img src="https://img.shields.io/badge/CyberArk_Defender-PAM_Core-EF3B2D?style=flat-square&logoColor=white" />
-  &nbsp;
-  <img src="https://img.shields.io/badge/CyberArk_Sentry-PAM_Advanced-EF3B2D?style=flat-square&logoColor=white" />
-</p>
-
----
-
 ## Portfolio Projects
 
 ### [multi-cloud-iam-nhi-governance](https://github.com/JustinGallimore/multi-cloud-iam-nhi-governance)
@@ -105,16 +89,6 @@ Two-phase identity audit and reporting project.
 Enterprise-grade governance program built in SailPoint ISC. Covers RBAC design, Separation of Duties policy configuration, access certification campaigns, and SOX audit evidence reporting — the full governance stack a compliance team would expect to see in a regulated environment.
 
 **Key areas covered:** role design and RBAC modeling, SoD policy configuration, certification campaign setup, reviewer workflows, and audit-ready evidence reporting.
-
----
-
-## Connect
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/justingallimore/">
-    <img src="https://img.shields.io/badge/LinkedIn-Justin_Gallimore-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-</p>
 
 ---
 
